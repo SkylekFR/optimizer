@@ -9,6 +9,9 @@ Product owner: the human. Factory: Claude and sub-agents. One story = one branch
 4. A separate reviewer agent reads the diff against the criteria and the rules below.
 5. Merge to `main` only after the review and, when possible, a green CI run on GitHub.
 
+## Commits
+Conventional Commits, checked by the `commit-msg` hook. Run `scripts/setup-hooks.sh` once per clone. Details in `docs/COMMITS.md`. The `commit` skill in `.claude/skills/commit` does it for agents.
+
 ## Definition of done
 - Every acceptance criterion has a test, using hand-written fakes (no mocking library).
 - Domain code returns `Result<T, DomainError>`; it never throws for expected failures.
