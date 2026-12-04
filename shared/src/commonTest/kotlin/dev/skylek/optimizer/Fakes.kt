@@ -3,12 +3,13 @@ package dev.skylek.optimizer
 import dev.skylek.optimizer.core.Result
 import dev.skylek.optimizer.domain.model.Category
 import dev.skylek.optimizer.domain.model.DomainError
+import dev.skylek.optimizer.domain.model.MentalLoad
 import dev.skylek.optimizer.domain.model.Round1Answer
 import dev.skylek.optimizer.domain.model.TaskCard
 import dev.skylek.optimizer.domain.repository.AnswerStore
 import dev.skylek.optimizer.domain.repository.TaskCatalogue
 
-fun card(id: String) = TaskCard(id, Category.CLEANING, "task_$id", 20, 4.0)
+fun card(id: String) = TaskCard(id, Category.CLEANING, "task_$id", 20, 4.0, MentalLoad.MEDIUM)
 
 class FakeCatalogue(private val cards: List<TaskCard>) : TaskCatalogue {
     override suspend fun allCards(): Result<List<TaskCard>, DomainError> = Result.Success(cards)

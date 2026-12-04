@@ -2,6 +2,9 @@ package dev.skylek.optimizer.domain.model
 
 enum class Category { CLEANING, MEALS, LAUNDRY, SHOPPING, ADMIN, INVISIBLE, HEALTH, CUSTOM }
 
+/** How much a task weighs on the mind, independent of its duration. */
+enum class MentalLoad { LIGHT, MEDIUM, HEAVY }
+
 /** A card in the catalogue. [nameKey] points to a French string kept outside the code (D-020). */
 data class TaskCard(
     val id: String,
@@ -9,6 +12,7 @@ data class TaskCard(
     val nameKey: String,
     val defaultMinutesPerOccurrence: Int,
     val occurrencesPerMonth: Double,
+    val mentalLoad: MentalLoad,
 )
 
 /** Round 1: "Is this yours?" */
