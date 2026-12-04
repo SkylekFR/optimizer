@@ -18,4 +18,7 @@ sealed interface DomainError {
     data class UnknownTask(val taskId: String) : DomainError
     data object NothingToUndo : DomainError
     data class Storage(val message: String) : DomainError
+    /** Minutes or yearly frequency of a card is zero or negative. */
+    data class InvalidEstimate(val taskId: String) : DomainError
+    data class DuplicateTask(val taskId: String) : DomainError
 }
