@@ -22,18 +22,18 @@ Source of truth for the product: the "MVP scope", "Task catalogue" and "Scoring 
 **US-00 Round 1 swipe use cases** — `done`
 As a user I answer "is this yours?" card by card, and can undo.
 
-**US-01 Task catalogue data** — `in progress`
+**US-01 Task catalogue data** — `done` (merged, not compiled yet)
 As a user I see 28 everyday task cards, so I recognise my own life.
 - 28 `TaskCard`s in 7 categories (cleaning 6, meals 4, laundry 4, shopping 4, admin 6, invisible 3, health 1), with default minutes, frequency and mental load (light, medium, heavy).
 - Texts are keys, not French strings. A `TaskCatalogue` implementation serves them in the catalogue order.
 - Test: count per category, no duplicate ids, every card has positive minutes and frequency.
 
-**US-03 Custom tasks** — `blocked` by US-01
+**US-03 Custom tasks** — `ready`
 As a user I add a task that is not in the list. The name stays on the phone; only the count may be recorded.
 
 ## E2 Decide
 
-**US-04 Round 2 (keep or drop) and estimate edits** — `blocked` by US-01
+**US-04 Round 2 (keep or drop) and estimate edits** — `ready`
 As a user I decide for each of my tasks, and correct the estimate (slider 5 to 120 minutes, frequency, mental load), with undo.
 
 ## E3 Results
