@@ -43,7 +43,7 @@ As a user I see hours per week, mental load and my top 3 tasks to drop. Always l
 
 ## E4 Optimise
 
-**US-02 Suggestion scoring** — `in progress`
+**US-02 Suggestion scoring** — `done` (merged, not compiled yet)
 As a user I get the best ideas first: most time won for least effort.
 - Lever table from the scoring rules (stop, reduce, shorter but more often, do differently, group, automate, equip, share at home, delegate), with saving share, effort 1 to 3 and cost.
 - Score = hours saved per month divided by effort. Order: get-off-plate cards first, then highest score, ties by heaviest mental load.
@@ -53,6 +53,8 @@ As a user I get the best ideas first: most time won for least effort.
 
 **US-06 Goal and suggestions list** — `blocked` by US-02, US-05
 As a user I set a weekly goal (2 h, 5 h, as much as possible) and whether I can spend money, then accept or skip ideas while a potential-time counter fills. If the goal cannot be reached, the app says so.
+- Glue to write: `TaskCard` stores occurrences per month and no levers, while `ScoringInput` wants occurrences per year and the levers each card offers. Add the "possible levers" per card from the catalogue page and a mapper.
+- Open product question: the scoring page's "pay bills, automate" example gives score 0.1 (effort 2) but its exceptions table says effort 1 (score 0.2). Decide which is right.
 
 ## E5 Follow-up
 
